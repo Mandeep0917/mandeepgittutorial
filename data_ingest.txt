@@ -8,3 +8,6 @@ Now I am in master and the bugfix branch
 this is the another changes in master
 
 new bug fix change
+
+
+I am the bug fix2 changes
